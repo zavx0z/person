@@ -1,0 +1,14 @@
+{
+  "name": "@person/human-middle-finger-metacarpal-left",
+  "version": "0.1.0",
+  "description": "Пястная кость среднего пальца левой руки.",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@metafor/dsl": "workspace:*",
+    "@metafor/ast": "workspace:*"
+  },
+  "scripts": {
+    "build": "metafor-build meta.ts --out meta.json"
+  }
+}

@@ -1,0 +1,22 @@
+import { MetaFor } from "@metafor/dsl"
+
+export default MetaFor(
+  "human-thigh-left",
+  {
+    desc: `
+Левое бедро.
+Верхняя часть левой ноги между тазобедренным суставом и коленом.
+`,
+  },
+)
+  .fields((field) => ({}))
+  .superposition({})
+  .mass({})
+  .processes(() => [])
+  .reactions(() => [])
+  .matter(
+    ({ html }) => html`
+      <meta-for src="person/human-knee-left" />
+    `,
+  )
+  .bulk()

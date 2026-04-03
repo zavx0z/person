@@ -1,0 +1,14 @@
+{
+  "name": "@person/human-little-finger-middle-phalanx-right",
+  "version": "0.1.0",
+  "description": "Средняя фаланга мизинца правой руки.",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@metafor/dsl": "workspace:*",
+    "@metafor/ast": "workspace:*"
+  },
+  "scripts": {
+    "build": "metafor-build meta.ts --out meta.json"
+  }
+}
