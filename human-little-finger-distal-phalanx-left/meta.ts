@@ -1,5 +1,3 @@
-import { MetaFor } from "@metafor/dsl"
-
 export default MetaFor(
   "human-little-finger-distal-phalanx-left",
   {

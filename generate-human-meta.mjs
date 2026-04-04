@@ -288,8 +288,6 @@ function formatMatter(children) {
 
 function buildMetaTs({ schemaName, descLines, children }) {
   return [
-    'import { MetaFor } from "@metafor/dsl"',
-    "",
     "export default MetaFor(",
     `  ${JSON.stringify(schemaName)},`,
     "  {",
